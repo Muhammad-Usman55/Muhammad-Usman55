@@ -44,13 +44,7 @@ I'm **Muhammad Usman Shahid**, a passionate **Machine Learning Engineer** with e
 
 *(More projects are available on my GitHub repositories)*
 
----
 
-## 📈 GitHub Stats
-
-![Muhammad-Usman55's GitHub stats](https://github-readme-stats.vercel.app/api?username=Muhammad-Usman55&show_icons=true&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Usman55&layout=compact&theme=radical)
 
 ---
 
