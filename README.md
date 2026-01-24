@@ -60,6 +60,7 @@ I'm **Muhammad Usman Shahid**, a passionate **Machine Learning Engineer** with e
 - Excel as a **Machine Learning Engineer** leveraging full-stack skills.  
 - Build **AI-powered web applications** with real-world impact.  
 - Contribute to **open-source projects** and collaborate globally.
+  
 
 ---
 
