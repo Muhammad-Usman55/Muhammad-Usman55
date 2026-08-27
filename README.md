@@ -106,32 +106,19 @@ AI-powered travel assistant that generates personalized travel plans using exter
 
 ---
 
-## GitHub
+## Currently Exploring
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Usman55&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Usman55&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Muhammad-Usman55&theme=tokyonight&hide_border=true"/>
-
-</div>
+`Advanced RAG` · `Multi-Agent Systems` · `LangGraph` · `MCP` · `LLM Fine-tuning` · `MLOps`
 
 ---
 
-## Currently Exploring
+## Contribution Activity
 
-* Advanced RAG
-* Multi-Agent Systems
-* LangGraph
-* MCP
-* LLM Fine-tuning
-* AI Deployment & MLOps
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Muhammad-Usman55/Muhammad-Usman55/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
 
 ---
 
