@@ -1,230 +1,118 @@
 <div align="center">
 
-# Hi, I'm Muhammad Usman Shahid 👋
+# Muhammad Usman Shahid
 
-### AI Engineer • Machine Learning • Generative AI • Full-Stack Developer
+### AI Engineer · Machine Learning · Generative AI · Full-Stack Development
 
-<p>
-Building production-ready AI applications powered by <b>LLMs</b>, <b>RAG</b>, <b>AI Agents</b>, and <b>Computer Vision</b>.
-</p>
-
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6D28D9&center=true&vCenter=true&width=700&lines=AI+Engineer;Building+LLM+Applications;Retrieval-Augmented+Generation+(RAG);AI+Agents+%7C+Computer+Vision;Full-Stack+AI+Development" />
-</p>
+Building intelligent applications with **LLMs, RAG, AI Agents, Computer Vision, and Machine Learning.**
 
 <p>
 <a href="https://github.com/Muhammad-Usman55">
-<img src="https://img.shields.io/github/followers/Muhammad-Usman55?label=Followers&logo=github&style=for-the-badge">
+<img src="https://img.shields.io/github/followers/Muhammad-Usman55?label=GitHub&style=flat-square&logo=github">
 </a>
-
 <a href="https://www.linkedin.com/in/Usman255/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
 </a>
-
 <a href="mailto:usmanshahidhnd2108@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white">
 </a>
-
 </p>
-
-<img src="https://komarev.com/ghpvc/?username=Muhammad-Usman55&style=for-the-badge&color=6D28D9" />
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+## About
 
-I'm an **AI Engineer** focused on building intelligent, production-ready software using **Machine Learning**, **Large Language Models**, and **Full-Stack Development**.
+I'm an **AI Engineer** focused on building practical AI systems and full-stack applications.
 
-I enjoy transforming complex business problems into scalable AI solutions—from data collection and model training to deployment and user-facing applications.
-
-### What I Do
-
-- 🤖 Large Language Models (LLMs)
-- 📚 Retrieval-Augmented Generation (RAG)
-- 🧠 AI Agents & Workflow Automation
-- 👁 Computer Vision
-- 🔍 NLP & Deep Learning
-- ⚡ FastAPI & Django Backends
-- 🌐 Full-Stack AI Applications
-- 🚀 Model Deployment & APIs
+My work includes **Machine Learning, Deep Learning, Computer Vision, Generative AI, RAG systems, AI Agents, and AI-powered web applications.**
 
 ---
 
-# 🚀 Featured Projects
+## Tech Stack
 
-## 🌿 Plant Disease Detection System
+**Languages**
 
-**Deep Learning • CNN • FastAPI • React**
+`Python` · `C++` · `Dart` · `JavaScript` · `TypeScript` · `HTML` · `CSS`
 
-Production-ready AI application for identifying plant diseases from leaf images.
+**AI & Machine Learning**
 
-**Highlights**
+`TensorFlow` · `PyTorch` · `Scikit-learn` · `OpenCV` · `YOLO`
 
-- 97%+ classification accuracy
-- 38 disease classes
-- REST API using FastAPI
-- React Frontend
-- Real-time prediction
+**Generative AI**
 
-🔗 https://github.com/Muhammad-Usman55
+`LangChain` · `LlamaIndex` · `OpenAI` · `Hugging Face` · `Ollama` · `RAG` · `AI Agents`
 
----
+**Development**
 
-## 🤖 Smart Course Material Q&A Bot
+`FastAPI` · `Django` · `React` · `Next.js` · `Tailwind CSS`
 
-**RAG • LangChain • Gemini • Streamlit**
+**Databases & Tools**
 
-AI-powered assistant capable of answering questions from uploaded PDFs, DOCX, and TXT files using Retrieval-Augmented Generation.
-
-**Tech**
-
-- LangChain
-- Vector Database
-- Embeddings
-- RAG
-- Streamlit
+`PostgreSQL` · `MongoDB` · `Pinecone` · `ChromaDB` · `FAISS` · `Docker` · `Git` · `MLflow`
 
 ---
 
-## 🗺 Google Maps Lead Scraper
+## Featured Projects
 
-**Chrome Extension • Automation**
+### Plant Disease Detection System
 
-High-performance Google Maps scraper capable of extracting thousands of business leads.
+CNN-based image classification system for detecting plant diseases from leaf images.
 
-**Features**
+**Tech:** TensorFlow · CNN · FastAPI · React
 
-- CSV Export
-- Excel Export
-- JSON Export
-- Email Extraction
-- Phone Numbers
-- Website Detection
+[GitHub](https://github.com/Muhammad-Usman55)
 
 ---
 
-## 💬 AI WhatsApp CRM
+### Smart Course Material Q&A Bot
 
-**Chrome Extension • AI • CRM**
+RAG-based AI assistant for asking questions from uploaded educational documents.
 
-Business CRM extension for WhatsApp Web featuring AI-generated replies, campaigns, contact management, and bulk messaging.
+**Tech:** LangChain · Gemini · RAG · Embeddings · Streamlit
 
----
-
-## ✈ AI Travel Agent (FYP)
-
-**AI Agents • LangChain • APIs**
-
-Intelligent travel planning assistant capable of generating personalized itineraries using real-time APIs.
+[GitHub](https://github.com/Muhammad-Usman55)
 
 ---
 
-# 🛠 Tech Stack
+### Google Maps Lead Scraper
 
-<details open>
+Automation tool for extracting business leads and exporting structured data.
 
-<summary><b>🤖 AI & Machine Learning</b></summary>
+**Tech:** JavaScript · Chrome Extension · Automation
 
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111111?style=for-the-badge)
-
-</details>
-
-<details open>
-
-<summary><b>🧠 LLM & Generative AI</b></summary>
-
-<br>
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6D28D9?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-
-</details>
-
-<details>
-
-<summary><b>🌐 Backend</b></summary>
-
-<br>
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-
-</details>
-
-<details>
-
-<summary><b>🎨 Frontend</b></summary>
-
-<br>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss)
-
-</details>
-
-<details>
-
-<summary><b>🗄 Database</b></summary>
-
-<br>
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6D28D9?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-111111?style=for-the-badge)
-
-</details>
-
-<details>
-
-<summary><b>☁️ DevOps & MLOps</b></summary>
-
-<br>
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
-![W&B](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge)
-
-</details>
+[GitHub](https://github.com/Muhammad-Usman55)
 
 ---
 
-# 🎯 Areas of Expertise
+### AI WhatsApp CRM
 
-| AI | Generative AI | Backend |
-|:-------------|:----------------|:-------------|
-| Machine Learning | LLM Applications | FastAPI |
-| Deep Learning | LangChain | Django |
-| Computer Vision | LlamaIndex | REST APIs |
-| CNN | AI Agents | PostgreSQL |
-| YOLO | Prompt Engineering | Docker |
-| NLP | RAG Pipelines | Deployment |
+AI-powered CRM extension for WhatsApp Web with contact management and automated replies.
+
+**Tech:** JavaScript · AI · CRM · Chrome Extension
+
+[GitHub](https://github.com/Muhammad-Usman55)
 
 ---
 
-# 📈 GitHub Analytics
+### AI Travel Agent
+
+AI-powered travel assistant that generates personalized travel plans using external APIs.
+
+**Tech:** AI Agents · LangChain · APIs · Next.js
+
+[GitHub](https://github.com/Muhammad-Usman55)
+
+---
+
+## GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Usman55&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Usman55&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Usman55&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Usman55&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -234,62 +122,39 @@ Intelligent travel planning assistant capable of generating personalized itinera
 
 </div>
 
-<div align="center">
+---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Usman55&theme=tokyo-night&hide_border=true"/>
+## Currently Exploring
 
-</div>
+* Advanced RAG
+* Multi-Agent Systems
+* LangGraph
+* MCP
+* LLM Fine-tuning
+* AI Deployment & MLOps
 
 ---
 
-# 🌱 Currently Learning
-
-- Advanced Retrieval-Augmented Generation (RAG)
-- Multi-Agent AI Systems
-- LangGraph
-- CrewAI
-- MCP Servers
-- LoRA & QLoRA Fine-tuning
-- AI Deployment
-- Production MLOps
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in collaborating on:
-
-- AI Applications
-- Machine Learning Projects
-- LLM Systems
-- RAG Pipelines
-- Open Source
-- Full-Stack Development
+## Let's Connect
 
 <div align="center">
 
-<a href="mailto:usmanshahidhnd2108@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+<a href="https://github.com/Muhammad-Usman55">
+<img src="https://img.shields.io/badge/GitHub-Muhammad--Usman55-181717?style=for-the-badge&logo=github">
 </a>
 
 <a href="https://www.linkedin.com/in/Usman255/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+<img src="https://img.shields.io/badge/LinkedIn-Usman255-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
-<a href="https://github.com/Muhammad-Usman55">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<a href="mailto:usmanshahidhnd2108@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-## 💡 Quote
-
-> **"Building intelligent software that solves real-world problems through AI."**
-
-⭐ **If you find my work useful, consider following me and starring my repositories!**
+### Building AI that solves real-world problems.
 
 </div>
