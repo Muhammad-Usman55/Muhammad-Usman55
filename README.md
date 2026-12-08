@@ -10,7 +10,7 @@ Building intelligent applications with **LLMs, RAG, AI Agents, Computer Vision, 
 <a href="https://github.com/Muhammad-Usman55">
 <img src="https://img.shields.io/github/followers/Muhammad-Usman55?label=GitHub&style=flat-square&logo=github">
 </a>
-<a href="https://www.linkedin.com/in/Usman255/">
+<a href="https://www.linkedin.com/in/muhammadusman55/">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
 </a>
 <a href="mailto:usmanshahidhnd2108@gmail.com">
@@ -54,55 +54,16 @@ My work includes **Machine Learning, Deep Learning, Computer Vision, Generative 
 
 ---
 
-## Featured Projects
+## Featured AI/ML Projects
 
-### Plant Disease Detection System
+| Project | Focus | Stack |
+| --- | --- | --- |
+| [TravelMate AI](https://github.com/Muhammad-Usman55/Travel-Mate-AI) | AI travel planning, chat and travel data integrations | Next.js, Django, MCP, WebSockets |
+| [Plant Doctor](https://github.com/Muhammad-Usman55/Plant-Doctor) | Plant leaf image classification with a full-stack prediction interface | TensorFlow, Keras, FastAPI, React |
+| [Smart Course Material Q&A Bot](https://github.com/Muhammad-Usman55/Smart-Course-Material-Q-A-Bot) | Retrieval-augmented question answering over course documents | LangChain, Gemini, FAISS, Streamlit |
+| [ASL Alphabet Recognition](https://github.com/Muhammad-Usman55/asl-alphabet-recognition-cnn) | Hand gesture image classification and deep learning experiments | Python, TensorFlow, Keras |
 
-CNN-based image classification system for detecting plant diseases from leaf images.
-
-**Tech:** TensorFlow · CNN · FastAPI · React
-
-[GitHub](https://github.com/Muhammad-Usman55)
-
----
-
-### Smart Course Material Q&A Bot
-
-RAG-based AI assistant for asking questions from uploaded educational documents.
-
-**Tech:** LangChain · Gemini · RAG · Embeddings · Streamlit
-
-[GitHub](https://github.com/Muhammad-Usman55)
-
----
-
-### Google Maps Lead Scraper
-
-Automation tool for extracting business leads and exporting structured data.
-
-**Tech:** JavaScript · Chrome Extension · Automation
-
-[GitHub](https://github.com/Muhammad-Usman55)
-
----
-
-### AI WhatsApp CRM
-
-AI-powered CRM extension for WhatsApp Web with contact management and automated replies.
-
-**Tech:** JavaScript · AI · CRM · Chrome Extension
-
-[GitHub](https://github.com/Muhammad-Usman55)
-
----
-
-### AI Travel Agent
-
-AI-powered travel assistant that generates personalized travel plans using external APIs.
-
-**Tech:** AI Agents · LangChain · APIs · Next.js
-
-[GitHub](https://github.com/Muhammad-Usman55)
+Explore the repository documentation for implementation details, setup requirements, and model limitations.
 
 ---
 
@@ -130,8 +91,8 @@ AI-powered travel assistant that generates personalized travel plans using exter
 <img src="https://img.shields.io/badge/GitHub-Muhammad--Usman55-181717?style=for-the-badge&logo=github">
 </a>
 
-<a href="https://www.linkedin.com/in/Usman255/">
-<img src="https://img.shields.io/badge/LinkedIn-Usman255-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<a href="https://www.linkedin.com/in/muhammadusman55/">
+<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 <a href="mailto:usmanshahidhnd2108@gmail.com">
