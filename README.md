@@ -2,107 +2,79 @@
 
 # Muhammad Usman Shahid
 
-### AI Engineer · Machine Learning · Generative AI · Full-Stack Development
+### AI / ML Engineer | Generative AI | Full-Stack Development
 
-Building intelligent applications with **LLMs, RAG, AI Agents, Computer Vision, and Machine Learning.**
+Building practical machine learning systems, intelligent assistants, and full-stack applications.
 
-<p>
-<a href="https://github.com/Muhammad-Usman55">
-<img src="https://img.shields.io/github/followers/Muhammad-Usman55?label=GitHub&style=flat-square&logo=github">
-</a>
-<a href="https://www.linkedin.com/in/muhammadusman55/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-<a href="mailto:usmanshahidhnd2108@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white">
-</a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadusman55/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Muhammad-Usman55?tab=repositories)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-I'm an **AI Engineer** focused on building practical AI systems and full-stack applications.
+I work at the intersection of artificial intelligence and software engineering. My projects range from computer vision and document-based question answering to multi-agent applications, data pipelines, and web development.
 
-My work includes **Machine Learning, Deep Learning, Computer Vision, Generative AI, RAG systems, AI Agents, and AI-powered web applications.**
+- **Machine learning:** Model development, data preprocessing, training, evaluation, and inference.
+- **Generative AI:** Retrieval-augmented generation (RAG), LLM applications, AI agents, and tool integrations.
+- **Full-stack engineering:** APIs, responsive interfaces, databases, and real-time applications.
+- **Open source:** Investigating reproducible issues, improving documentation, and reviewing proposed code changes.
 
----
+## Selected Projects
 
-## Tech Stack
-
-**Languages**
-
-`Python` · `C++` · `Dart` · `JavaScript` · `TypeScript` · `HTML` · `CSS`
-
-**AI & Machine Learning**
-
-`TensorFlow` · `PyTorch` · `Scikit-learn` · `OpenCV` · `YOLO`
-
-**Generative AI**
-
-`LangChain` · `LlamaIndex` · `OpenAI` · `Hugging Face` · `Ollama` · `RAG` · `AI Agents`
-
-**Development**
-
-`FastAPI` · `Django` · `React` · `Next.js` · `Tailwind CSS`
-
-**Databases & Tools**
-
-`PostgreSQL` · `MongoDB` · `Pinecone` · `ChromaDB` · `FAISS` · `Docker` · `Git` · `MLflow`
-
----
-
-## Featured AI/ML Projects
-
-| Project | Focus | Stack |
+| Project | What it does | Core technologies |
 | --- | --- | --- |
-| [TravelMate AI](https://github.com/Muhammad-Usman55/Travel-Mate-AI) | AI travel planning, chat and travel data integrations | Next.js, Django, MCP, WebSockets |
-| [Plant Doctor](https://github.com/Muhammad-Usman55/Plant-Doctor) | Plant leaf image classification with a full-stack prediction interface | TensorFlow, Keras, FastAPI, React |
-| [Smart Course Material Q&A Bot](https://github.com/Muhammad-Usman55/Smart-Course-Material-Q-A-Bot) | Retrieval-augmented question answering over course documents | LangChain, Gemini, FAISS, Streamlit |
-| [ASL Alphabet Recognition](https://github.com/Muhammad-Usman55/asl-alphabet-recognition-cnn) | Hand gesture image classification and deep learning experiments | Python, TensorFlow, Keras |
+| [TravelMate AI](https://github.com/Muhammad-Usman55/Travel-Mate-AI) | AI travel planning assistant with real-time chat and travel data integrations | Next.js, Django, MCP, WebSockets |
+| [Plant Doctor](https://github.com/Muhammad-Usman55/Plant-Doctor) | CNN-based plant leaf classification with a web prediction interface | Python, TensorFlow, Keras, FastAPI, React |
+| [Smart Course Material Q&A Bot](https://github.com/Muhammad-Usman55/Smart-Course-Material-Q-A-Bot) | Source-backed questions and answers over uploaded course documents | LangChain, Gemini, Streamlit, RAG |
+| [HANDY — Smart Data Warehouse](https://github.com/Muhammad-Usman55/HANDY) | CSV cleaning, ETL, data profiling, analytics, and ML experiments | Python, SQLite, scikit-learn, Streamlit |
+| [ASL Alphabet Recognition](https://github.com/Muhammad-Usman55/asl-alphabet-recognition-cnn) | CNN experiments for recognizing static hand gesture images | Python, TensorFlow, Keras |
+| [Aimrox](https://github.com/Muhammad-Usman55/pubgframes) | Mobile gaming device catalog with hardware profiles and FPS estimates | Next.js, TypeScript, Tailwind CSS |
 
-Explore the repository documentation for implementation details, setup requirements, and model limitations.
+Project repositories contain implementation details, setup instructions, and relevant limitations. 
+
+## Technical Toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C++, JavaScript, TypeScript, Dart |
+| Machine learning | TensorFlow, Keras, PyTorch, scikit-learn |
+| Computer vision | OpenCV, YOLO, CNNs |
+| Generative AI | LangChain, LlamaIndex, Hugging Face, Gemini, OpenAI, Ollama |
+| Backend | FastAPI, Django, REST APIs, WebSockets |
+| Frontend | React, Next.js, Streamlit, Tailwind CSS |
+| Data & retrieval | SQLite, PostgreSQL, MongoDB, FAISS, ChromaDB, Pinecone |
+| Developer tools | Git, GitHub, Docker, MLflow |
+
+## Open-Source Contributions
+
+Selected public issue reports and code review discussions:
+
+| Project | Contribution |
+| --- | --- |
+| [JMESPath](https://github.com/jmespath/jmespath.py/issues/405) | Documentation report: Python console example |
+| [Faker](https://github.com/joke2k/faker/issues/2591) | Documentation report: Python compatibility information |
+| [more-itertools](https://github.com/more-itertools/more-itertools/issues/1396) | Bug report: numerical behavior of running mean |
+| [Tenacity](https://github.com/jd/tenacity/pull/791) | Code review discussion: asynchronous return-type annotations |
+| [Toolz](https://github.com/pytoolz/toolz/pull/638) | Code review discussion: memoization and keyword arguments |
+
+These links point to submitted issues and review discussions, not necessarily accepted or merged changes. Recent contributions include AI-assisted analysis; the individual discussions provide their context.
+
+## Currently Learning
+
+- Advanced retrieval and evaluation for RAG systems
+- Agent orchestration, LangGraph, and Model Context Protocol (MCP)
+- Model deployment, monitoring, and MLOps
+- Testing and maintainable software architecture
 
 ---
 
-## Currently Exploring
-
-`Advanced RAG` · `Multi-Agent Systems` · `LangGraph` · `MCP` · `LLM Fine-tuning` · `MLOps`
-
----
-
-## Contribution Activity
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Muhammad-Usman55/Muhammad-Usman55/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+**Open to learning, technical collaboration, and AI/ML opportunities.**
 
-</div>
-
----
-
-## Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/Muhammad-Usman55">
-<img src="https://img.shields.io/badge/GitHub-Muhammad--Usman55-181717?style=for-the-badge&logo=github">
-</a>
-
-<a href="https://www.linkedin.com/in/muhammadusman55/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:usmanshahidhnd2108@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-</div>
-
-<div align="center">
-
-### Building AI that solves real-world problems.
+[LinkedIn](https://www.linkedin.com/in/muhammadusman55/) · [Explore my repositories](https://github.com/Muhammad-Usman55?tab=repositories)
 
 </div>
